@@ -110,13 +110,6 @@ Shows a centered quote by Andrew Ng for emphasis and pacing during the presentat
 
 Ends the deck with a call to action and contact information.
 
-## Screenshot Template
-
-Use this section as a template for adding screenshots of the website later.
-
-### Example Screenshot Block
-
-```md
 ## Screenshots
 
 ### Cover Slide
@@ -133,43 +126,3 @@ Use this section as a template for adding screenshots of the website later.
 
 ### Outro Slide
 ![Outro Slide](./screenshots/outro-slide.png)
-```
-
-### Ready-To-Fill Screenshot Section
-
-## Screenshots
-
-### Cover Slide
-Add screenshot here:
-
-```md
-![Cover Slide](./screenshots/cover-slide.png)
-```
-
-### Intro Slide
-Add screenshot here:
-
-```md
-![Intro Slide](./screenshots/intro-slide.png)
-```
-
-### Analytics Slide
-Add screenshot here:
-
-```md
-![Analytics Slide](./screenshots/analytics-slide.png)
-```
-
-### Quote Slide
-Add screenshot here:
-
-```md
-![Quote Slide](./screenshots/quote-slide.png)
-```
-
-### Outro Slide
-Add screenshot here:
-
-```md
-![Outro Slide](./screenshots/outro-slide.png)
-```
