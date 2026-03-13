@@ -173,13 +173,3 @@ Add screenshot here:
 ```md
 ![Outro Slide](./screenshots/outro-slide.png)
 ```
-
-## Notes
-
-- If you want to add actual screenshots, create a `screenshots` folder in the project root and place your images there.
-- Recommended file names:
-  - `cover-slide.png`
-  - `intro-slide.png`
-  - `analytics-slide.png`
-  - `quote-slide.png`
-  - `outro-slide.png`
